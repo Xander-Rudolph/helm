@@ -28,11 +28,16 @@ azure:
   workloadIdentity: false
   usePodIdentity: false
   useVMManagedIdentity: false
-#   keyVaultName: 
-#   kvSecrets:
-#   - "key-vault-entry"
-#   clientId:
-#   tenantId: 
+  # storage:
+  #   share: public
+  #   class: azurefile-csi
+  #   capacity: 10Gi
+  # keyVaultName: 
+  # kvSecrets:
+  # - "key-vault-entry"
+  # clientId:
+  # tenantId: 
+
 
 service:
   type: ClusterIP
@@ -69,6 +74,12 @@ podAnnotations: {}
 
 podSecurityContext: {}
   # fsGroup: 2000
+
+dnsConfig: {}
+  # If the pod doesn't have a default name server
+  # nameservers:
+  #   - 8.8.8.8
+  #   - 8.8.4.4
 
 securityContext: {}
   # capabilities:
@@ -116,12 +127,10 @@ resources: {}
   #   cpu: 100m
   #   memory: 128Mi
 
-replicaCount: 3
-
 autoscaling:
   enabled: false
-  minReplicas: 3
-  maxReplicas: 5
+  minReplicas: 1
+  maxReplicas: 3
   targetCPUUtilizationPercentage: 80
   targetMemoryUtilizationPercentage: 80
 
