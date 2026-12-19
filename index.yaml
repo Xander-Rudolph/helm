@@ -1,0 +1,258 @@
+apiVersion: v1
+entries:
+  aikube:
+  - apiVersion: v2
+    appVersion: 0.0.1
+    created: "2025-02-03T17:39:22.481940557Z"
+    dependencies:
+    - name: traefik
+      repository: https://helm.traefik.io/traefik
+      version: ^10.30.0
+    - alias: stable-diffusion-webui
+      name: swissserve
+      repository: https://xander-rudolph.github.io/helm
+      version: 0.4.9
+    - alias: ollama
+      name: swissserve
+      repository: https://xander-rudolph.github.io/helm
+      version: 0.4.9
+    - alias: open-webui
+      name: swissserve
+      repository: https://xander-rudolph.github.io/helm
+      version: 0.4.9
+    - alias: searxng
+      name: swissserve
+      repository: https://xander-rudolph.github.io/helm
+      version: 0.4.9
+    description: A Helm chart for openweb-ui
+    digest: 9f8abdca740912ef39c7e60fd60c8ada87493671695d3af613e931b41b9812f5
+    icon: file://icon.png
+    name: aikube
+    type: application
+    urls:
+    - https://github.com/Xander-Rudolph/helm/releases/download/aikube-1.0.0/aikube-1.0.0.tgz
+    version: 1.0.0
+  grafana:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-01-25T12:22:30.450801197Z"
+    description: A Helm chart for Kubernetes
+    digest: 4b48abca959d84ac67144fb2a25ef355889f52eae59af4e52d69187c3e2874b7
+    icon: file://icon.png
+    name: grafana
+    type: application
+    urls:
+    - https://github.com/Xander-Rudolph/helm/releases/download/grafana-0.4.5/grafana-0.4.5.tgz
+    version: 0.4.5
+  mediakube:
+  - apiVersion: v2
+    appVersion: 0.0.1
+    created: "2025-01-26T14:01:39.136725972Z"
+    dependencies:
+    - name: traefik
+      repository: https://helm.traefik.io/traefik
+      version: ^10.30.0
+    - alias: transmission
+      name: swissserve
+      repository: https://xander-rudolph.github.io/helm
+      version: 0.4.9
+    - alias: sonarr
+      name: swissserve
+      repository: https://xander-rudolph.github.io/helm
+      version: 0.4.9
+    - alias: radarr
+      name: swissserve
+      repository: https://xander-rudolph.github.io/helm
+      version: 0.4.9
+    - alias: prowlarr
+      name: swissserve
+      repository: https://xander-rudolph.github.io/helm
+      version: 0.4.9
+    - alias: readarr
+      name: swissserve
+      repository: https://xander-rudolph.github.io/helm
+      version: 0.4.9
+    - alias: lidarr
+      name: swissserve
+      repository: https://xander-rudolph.github.io/helm
+      version: 0.4.9
+    - alias: bazarr
+      name: swissserve
+      repository: https://xander-rudolph.github.io/helm
+      version: 0.4.9
+    - alias: ombi
+      name: swissserve
+      repository: https://xander-rudolph.github.io/helm
+      version: 0.4.9
+    - alias: emulatorjs
+      name: swissserve
+      repository: https://xander-rudolph.github.io/helm
+      version: 0.4.9
+    description: A Helm chart for transmission deployed behind a traefik ingress
+    digest: 53a4e46635db7dd119de7ef906c99af58496bfd6f83e8e34b7160907ede388a1
+    icon: file://icon.png
+    name: mediakube
+    type: application
+    urls:
+    - https://github.com/Xander-Rudolph/helm/releases/download/mediakube-2.0.0/mediakube-2.0.0.tgz
+    version: 2.0.0
+  swissserve:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-10-07T20:23:20.262565233Z"
+    description: A Helm chart for Kubernetes
+    digest: a136c548af8eb2048544212c3f46a9b9230e31c40095f72166928256caed0ec1
+    icon: file://icon.png
+    name: swissserve
+    type: application
+    urls:
+    - https://github.com/Xander-Rudolph/helm/releases/download/swissserve-0.4.11/swissserve-0.4.11.tgz
+    version: 0.4.11
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-05-23T18:40:32.529550074Z"
+    description: A Helm chart for Kubernetes
+    digest: 76f90aaa83a492bcac940f1aca1bbf245ab9e6edbddf023810df2b8cb14e5a12
+    icon: file://icon.png
+    name: swissserve
+    type: application
+    urls:
+    - https://github.com/Xander-Rudolph/helm/releases/download/swissserve-0.4.10/swissserve-0.4.10.tgz
+    version: 0.4.10
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-01-26T13:35:17.182552757Z"
+    description: A Helm chart for Kubernetes
+    digest: fb292996bd2581cbcf5bd829ee437a6f1c1edf14fed641f0af419fbf4184285a
+    icon: file://icon.png
+    name: swissserve
+    type: application
+    urls:
+    - https://github.com/Xander-Rudolph/helm/releases/download/swissserve-0.4.9/swissserve-0.4.9.tgz
+    version: 0.4.9
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-01-25T13:23:44.961166706Z"
+    description: A Helm chart for Kubernetes
+    digest: cd387c3276cb967ba9f061d9bdd8259494fff88c74e5b340b2a6991e48e42c04
+    icon: file://icon.png
+    name: swissserve
+    type: application
+    urls:
+    - https://github.com/Xander-Rudolph/helm/releases/download/swissserve-0.4.8/swissserve-0.4.8.tgz
+    version: 0.4.8
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-01-25T12:22:30.536860374Z"
+    description: A Helm chart for Kubernetes
+    digest: 7de408acae55cd160c7fa8b41f3a87a2153763a7af45d762fc77e6841401aaf8
+    icon: file://icon.png
+    name: swissserve
+    type: application
+    urls:
+    - https://github.com/Xander-Rudolph/helm/releases/download/swissserve-0.4.7/swissserve-0.4.7.tgz
+    version: 0.4.7
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2024-11-27T19:02:53.886851041Z"
+    description: A Helm chart for Kubernetes
+    digest: c7a5b87be71bb91052ad43a6c9f48f0d55bd6c52198ffd0fe4cdf761089d6214
+    icon: file://icon.png
+    name: swissserve
+    type: application
+    urls:
+    - https://github.com/Xander-Rudolph/helm/releases/download/swissserve-0.4.6/swissserve-0.4.6.tgz
+    version: 0.4.6
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2024-02-02T00:27:12.321324244Z"
+    description: A Helm chart for Kubernetes
+    digest: d28a8982b43be4b69c8d6278dd1935a66807f1dcb88496d1e560f24fffeb3789
+    icon: file://icon.png
+    name: swissserve
+    type: application
+    urls:
+    - https://github.com/Xander-Rudolph/helm/releases/download/swissserve-0.4.4/swissserve-0.4.4.tgz
+    version: 0.4.4
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2024-02-02T00:09:42.204121355Z"
+    description: A Helm chart for Kubernetes
+    digest: e831aeea0184e06b6f412289ea16d1fc65b71c19275782f76e89ecba356f6c10
+    icon: file://icon.png
+    name: swissserve
+    type: application
+    urls:
+    - https://github.com/Xander-Rudolph/helm/releases/download/swissserve-0.4.3/swissserve-0.4.3.tgz
+    version: 0.4.3
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2024-02-01T21:54:30.545804067Z"
+    description: A Helm chart for Kubernetes
+    digest: 20016894e65b8a876784ebf4e43179854c580405f0a7c13a8840b47b6f143292
+    icon: file://icon.png
+    name: swissserve
+    type: application
+    urls:
+    - https://github.com/Xander-Rudolph/helm/releases/download/swissserve-0.4.2/swissserve-0.4.2.tgz
+    version: 0.4.2
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2024-01-21T21:29:17.662934345Z"
+    description: A Helm chart for Kubernetes
+    digest: f4a0185eaa2980a4583cef6097962b07e2a4b8db3ca38a0dc68b1b34e8ca2e17
+    icon: file://icon.png
+    name: swissserve
+    type: application
+    urls:
+    - https://github.com/Xander-Rudolph/helm/releases/download/swissserve-0.4.1/swissserve-0.4.1.tgz
+    version: 0.4.1
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2024-01-21T19:28:18.199149519Z"
+    description: A Helm chart for Kubernetes
+    digest: c2835dcd0b94b55e4fa690b1a549c9efe69de1649626ecacd74f2fdedd484f48
+    icon: file://icon.png
+    name: swissserve
+    type: application
+    urls:
+    - https://github.com/Xander-Rudolph/helm/releases/download/swissserve-0.3.0/swissserve-0.3.0.tgz
+    version: 0.3.0
+  umbrella:
+  - apiVersion: v2
+    appVersion: 0.0.1
+    created: "2024-01-21T21:30:30.880349889Z"
+    dependencies:
+    - name: traefik
+      repository: https://helm.traefik.io/traefik
+      version: ^10.30.0
+    - alias: hello-world
+      name: swissserve
+      repository: https://xander-rudolph.github.io/helm
+      version: ^0
+    description: A Helm chart for Kubernetes
+    digest: 4935db92517ed17e135e4197e3d3802b66465b0aca43805d78d0358fc2e336ca
+    name: umbrella
+    type: application
+    urls:
+    - https://github.com/Xander-Rudolph/helm/releases/download/umbrella-1.0.1/umbrella-1.0.1.tgz
+    version: 1.0.1
+  - apiVersion: v2
+    appVersion: 0.0.1
+    created: "2024-01-21T19:44:23.933704379Z"
+    dependencies:
+    - name: traefik
+      repository: https://helm.traefik.io/traefik
+      version: ^10.30.0
+    - alias: hello-world
+      name: swissserve
+      repository: https://xander-rudolph.github.io/helm
+      version: ^0
+    description: A Helm chart for Kubernetes
+    digest: 30d2d5a6313d7420bc8f682f7019fc9a9417eca2fdbdec7fa136958c351d83a1
+    name: umbrella
+    type: application
+    urls:
+    - https://github.com/Xander-Rudolph/helm/releases/download/umbrella-1.0.0/umbrella-1.0.0.tgz
+    version: 1.0.0
+generated: "2025-10-07T20:23:20.262617781Z"
