@@ -25,10 +25,10 @@ jobs:
       changes: ${{ steps.changes.outputs.changes }}
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         
       - name: Get changes
-        uses: dorny/paths-filter@v3
+        uses: dorny/paths-filter@v4
         id: changes
         with:
           # TODO: there must be a way to filter what i don't want and summarize it so I don't need to declare it here
@@ -37,16 +37,6 @@ jobs:
             umbrella: '${{ env.working-directory }}/umbrella/**'
             mediakube: '${{ env.working-directory }}/mediakube/**'
 
-  review-pr:
-    permissions:
-      pull-requests: write
-      contents: read
-    if: ${{ github.event_name == 'pull_request' }}
-    uses: xander-rudolph/.github/.github/workflows/ollama-pr.yml@main
-    secrets: inherit
-    with:
-      model: codellama
-      
   bump-version:
     permissions:
       contents: write
@@ -58,7 +48,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           # head_ref is used in the context of a PR and changes only runs on PR
           ref: ${{ github.head_ref }}
@@ -140,7 +130,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
@@ -150,10 +140,10 @@ jobs:
           git config user.email "$GITHUB_ACTOR@users.noreply.github.com"
 
       - name: Install Helm
-        uses: azure/setup-helm@v4
+        uses: azure/setup-helm@v5
 
       - name: Run chart-releaser
-        uses: helm/chart-releaser-action@v1.7.0
+        uses: helm/chart-releaser-action@v1.9.0
         env:
           CR_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
           CR_SKIP_EXISTING: true
