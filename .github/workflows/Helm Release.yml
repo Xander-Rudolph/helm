@@ -37,16 +37,6 @@ jobs:
             umbrella: '${{ env.working-directory }}/umbrella/**'
             mediakube: '${{ env.working-directory }}/mediakube/**'
 
-  review-pr:
-    permissions:
-      pull-requests: write
-      contents: read
-    if: ${{ github.event_name == 'pull_request' }}
-    uses: xander-rudolph/.github/.github/workflows/ollama-pr.yml@main
-    secrets: inherit
-    with:
-      model: codellama
-      
   bump-version:
     permissions:
       contents: write
